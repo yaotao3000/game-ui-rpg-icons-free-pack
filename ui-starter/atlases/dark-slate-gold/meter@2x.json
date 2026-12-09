@@ -1,0 +1,246 @@
+{
+  "texture": "meter@2x.png",
+  "size": [
+    864,
+    96
+  ],
+  "scale": 2,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 6,
+  "frames": {
+    "health-track": {
+      "rect": [
+        6,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "health-fill": {
+      "rect": [
+        102,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "mana-track": {
+      "rect": [
+        198,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "mana-fill": {
+      "rect": [
+        294,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "stamina-track": {
+      "rect": [
+        390,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "stamina-fill": {
+      "rect": [
+        486,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "experience-track": {
+      "rect": [
+        582,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "experience-fill": {
+      "rect": [
+        678,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "progress-track": {
+      "rect": [
+        774,
+        6,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "progress-fill": {
+      "rect": [
+        6,
+        54,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "slider-track": {
+      "rect": [
+        102,
+        54,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "slider-fill": {
+      "rect": [
+        198,
+        54,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "divider": {
+      "rect": [
+        294,
+        54,
+        84,
+        36
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "image": "accent-64.png",
+  "size": [
+    288,
+    72
+  ],
+  "origin": "top-left",
+  "cell_padding": 4,
+  "frames": {
+    "exploration-town-marker": {
+      "x": 4,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/exploration/sh_rpg_exploration_town_marker_accent_64.png"
+    },
+    "exploration-port-marker": {
+      "x": 76,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/exploration/sh_rpg_exploration_port_marker_accent_64.png"
+    },
+    "exploration-dungeon-marker": {
+      "x": 148,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/exploration/sh_rpg_exploration_dungeon_marker_accent_64.png"
+    },
+    "exploration-waystone-marker": {
+      "x": 220,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/exploration/sh_rpg_exploration_waystone_marker_accent_64.png"
+    }
+  }
+}

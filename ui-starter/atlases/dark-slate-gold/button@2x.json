@@ -1,0 +1,228 @@
+{
+  "texture": "button@2x.png",
+  "size": [
+    1260,
+    184
+  ],
+  "scale": 2,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 6,
+  "frames": {
+    "button-primary-normal": {
+      "rect": [
+        6,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-primary-hover": {
+      "rect": [
+        146,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-primary-pressed": {
+      "rect": [
+        286,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-primary-disabled": {
+      "rect": [
+        426,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-secondary-normal": {
+      "rect": [
+        566,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-secondary-hover": {
+      "rect": [
+        706,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-secondary-pressed": {
+      "rect": [
+        846,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-secondary-disabled": {
+      "rect": [
+        986,
+        6,
+        128,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-icon-square-normal": {
+      "rect": [
+        1126,
+        6,
+        80,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-icon-square-hover": {
+      "rect": [
+        6,
+        98,
+        80,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-icon-square-pressed": {
+      "rect": [
+        146,
+        98,
+        80,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    "button-icon-square-disabled": {
+      "rect": [
+        286,
+        98,
+        80,
+        80
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ]
+    }
+  }
+}

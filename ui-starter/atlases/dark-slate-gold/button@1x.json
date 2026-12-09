@@ -1,0 +1,228 @@
+{
+  "texture": "button@1x.png",
+  "size": [
+    630,
+    92
+  ],
+  "scale": 1,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 3,
+  "frames": {
+    "button-primary-normal": {
+      "rect": [
+        3,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-primary-hover": {
+      "rect": [
+        73,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-primary-pressed": {
+      "rect": [
+        143,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-primary-disabled": {
+      "rect": [
+        213,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-secondary-normal": {
+      "rect": [
+        283,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-secondary-hover": {
+      "rect": [
+        353,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-secondary-pressed": {
+      "rect": [
+        423,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-secondary-disabled": {
+      "rect": [
+        493,
+        3,
+        64,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-icon-square-normal": {
+      "rect": [
+        563,
+        3,
+        40,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-icon-square-hover": {
+      "rect": [
+        3,
+        49,
+        40,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-icon-square-pressed": {
+      "rect": [
+        73,
+        49,
+        40,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    "button-icon-square-disabled": {
+      "rect": [
+        143,
+        49,
+        40,
+        40
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        14,
+        14,
+        14,
+        14
+      ]
+    }
+  }
+}

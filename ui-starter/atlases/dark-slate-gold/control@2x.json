@@ -1,0 +1,516 @@
+{
+  "texture": "control@2x.png",
+  "size": [
+    1188,
+    352
+  ],
+  "scale": 2,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 6,
+  "frames": {
+    "tab-normal": {
+      "rect": [
+        6,
+        6,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "tab-hover": {
+      "rect": [
+        138,
+        6,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "tab-pressed": {
+      "rect": [
+        270,
+        6,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "tab-disabled": {
+      "rect": [
+        402,
+        6,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "toggle-off-normal": {
+      "rect": [
+        534,
+        6,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-off-hover": {
+      "rect": [
+        666,
+        6,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-off-pressed": {
+      "rect": [
+        798,
+        6,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-off-disabled": {
+      "rect": [
+        930,
+        6,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-on-normal": {
+      "rect": [
+        1062,
+        6,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-on-hover": {
+      "rect": [
+        6,
+        94,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-on-pressed": {
+      "rect": [
+        138,
+        94,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "toggle-on-disabled": {
+      "rect": [
+        270,
+        94,
+        84,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-off-normal": {
+      "rect": [
+        402,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-off-hover": {
+      "rect": [
+        534,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-off-pressed": {
+      "rect": [
+        666,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-off-disabled": {
+      "rect": [
+        798,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-on-normal": {
+      "rect": [
+        930,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-on-hover": {
+      "rect": [
+        1062,
+        94,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-on-pressed": {
+      "rect": [
+        6,
+        182,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "checkbox-on-disabled": {
+      "rect": [
+        138,
+        182,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "dropdown-normal": {
+      "rect": [
+        270,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "dropdown-hover": {
+      "rect": [
+        402,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "dropdown-pressed": {
+      "rect": [
+        534,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "dropdown-disabled": {
+      "rect": [
+        666,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "text-field-normal": {
+      "rect": [
+        798,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "text-field-hover": {
+      "rect": [
+        930,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "text-field-pressed": {
+      "rect": [
+        1062,
+        182,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "text-field-disabled": {
+      "rect": [
+        6,
+        270,
+        120,
+        76
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "image": "light-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "interface-backpack": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/interface/sh_rpg_interface_backpack_light_128.png"
+    },
+    "interface-settings-gear": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/interface/sh_rpg_interface_settings_gear_light_128.png"
+    },
+    "interface-manual-save": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/interface/sh_rpg_interface_manual_save_light_128.png"
+    },
+    "interface-gamepad": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/interface/sh_rpg_interface_gamepad_light_128.png"
+    }
+  }
+}

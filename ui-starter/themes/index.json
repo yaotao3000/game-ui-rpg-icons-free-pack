@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "dark-slate-gold",
+    "name": "Dark Slate Gold",
+    "motif": "diamond",
+    "backdrop": "#121620",
+    "face": "#273148",
+    "inset": "#202739",
+    "edge": "#a88c62",
+    "accent": "#efcb83",
+    "text": "#fff3d7",
+    "quiet": "#c3c7d0",
+    "resource": "themes/dark-slate-gold.tres"
+  }
+]

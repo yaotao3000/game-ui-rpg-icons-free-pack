@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector RPG Icons — Small Hours</title>
+<link rel="stylesheet" href="preview.css">
+<main>
+  <p class="brand">SMALL HOURS / VECTOR RPG ICONS</p>
+  <h1>Find an icon for your game</h1>
+  <p id="summary"></p>
+  <form aria-label="Filter icons" onsubmit="return false">
+    <label>Category <select id="category"></select></label>
+    <label>Palette <select id="palette"></select></label>
+    <label>Search <input type="search" id="search" placeholder="Sword, shop, or trap"></label>
+  </form>
+  <p id="count" aria-live="polite"></p>
+  <div class="work"><div id="icons" class="grid"></div>
+    <aside id="inspector">
+      <div class="stage"><img id="big" alt="" width="128" height="128" hidden></div>
+      <h2 id="name">Pick an icon</h2>
+      <p id="path"></p>
+      <div class="actions" id="files" hidden><a id="png64" download>64 px PNG</a><a id="png128" download>128 px PNG</a><a id="svg" download>Editable SVG</a></div>
+    </aside>
+  </div>
+  <div class="catalog"><h2>40 included designs</h2><p>Use the interactive grid above to find a design in the free pack.</p><img src="../docs/free-40-icons.jpg" alt="The 40 included icon designs"></div>
+  <footer><a href="https://small-hours-assets.vercel.app/inventory-filter-icons">Pack details and free ZIP</a> · <a href="https://yaotao3000.itch.io/inventory-filter-icons">Get the full edition on itch.io</a></footer>
+</main>
+<script src="catalog.js" defer></script>
+<script src="preview.js" defer></script>
+</html>

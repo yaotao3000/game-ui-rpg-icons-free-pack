@@ -1,0 +1,55 @@
+{
+  "image": "light-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "magic-fire": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/magic/sh_rpg_magic_fire_light_128.png"
+    },
+    "magic-ice": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/magic/sh_rpg_magic_ice_light_128.png"
+    },
+    "magic-lightning": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/magic/sh_rpg_magic_lightning_light_128.png"
+    },
+    "magic-mana-shield": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/magic/sh_rpg_magic_mana_shield_light_128.png"
+    }
+  }
+}

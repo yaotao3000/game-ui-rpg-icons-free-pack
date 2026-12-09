@@ -1,0 +1,55 @@
+{
+  "image": "accent-64.png",
+  "size": [
+    288,
+    72
+  ],
+  "origin": "top-left",
+  "cell_padding": 4,
+  "frames": {
+    "rewards-coin-stack": {
+      "x": 4,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/rewards/sh_rpg_rewards_coin_stack_accent_64.png"
+    },
+    "rewards-royal-crown": {
+      "x": 76,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/rewards/sh_rpg_rewards_royal_crown_accent_64.png"
+    },
+    "rewards-trophy": {
+      "x": 148,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/rewards/sh_rpg_rewards_trophy_accent_64.png"
+    },
+    "rewards-quest-scroll": {
+      "x": 220,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/rewards/sh_rpg_rewards_quest_scroll_accent_64.png"
+    }
+  }
+}

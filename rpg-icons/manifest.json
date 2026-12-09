@@ -1,0 +1,1145 @@
+{
+  "version": "1.0.0",
+  "edition": "sample",
+  "categories": [
+    {
+      "id": "weapons",
+      "label": "Weapons & ranged gear"
+    },
+    {
+      "id": "armor",
+      "label": "Armor & accessories"
+    },
+    {
+      "id": "supplies",
+      "label": "Potions, food & materials"
+    },
+    {
+      "id": "magic",
+      "label": "Magic, skills & status"
+    },
+    {
+      "id": "exploration",
+      "label": "Exploration & map markers"
+    },
+    {
+      "id": "interface",
+      "label": "Interface & controls"
+    },
+    {
+      "id": "creatures",
+      "label": "Creatures, NPCs & classes"
+    },
+    {
+      "id": "buildings",
+      "label": "Buildings, farms & workshops"
+    },
+    {
+      "id": "dungeon",
+      "label": "Dungeon mechanisms & traps"
+    },
+    {
+      "id": "rewards",
+      "label": "Currency, quests & awards"
+    }
+  ],
+  "palette": {
+    "accent": "#f5bf76",
+    "light": "#f4f2e9",
+    "dark": "#172522"
+  },
+  "size_options": [
+    64,
+    128
+  ],
+  "viewBox": [
+    0,
+    0,
+    64,
+    64
+  ],
+  "filter": "linear",
+  "resize": "contain, preserve aspect ratio",
+  "icons": [
+    {
+      "id": "weapons-longsword",
+      "label": "Longsword",
+      "category": "weapons",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/weapons/sh_rpg_weapons_longsword.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/weapons/sh_rpg_weapons_longsword_accent_64.png",
+          "128": "art/png/accent/128/weapons/sh_rpg_weapons_longsword_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/weapons/sh_rpg_weapons_longsword_light_64.png",
+          "128": "art/png/light/128/weapons/sh_rpg_weapons_longsword_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/weapons/sh_rpg_weapons_longsword_dark_64.png",
+          "128": "art/png/dark/128/weapons/sh_rpg_weapons_longsword_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "weapons-bearded-axe",
+      "label": "Bearded axe",
+      "category": "weapons",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/weapons/sh_rpg_weapons_bearded_axe.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/weapons/sh_rpg_weapons_bearded_axe_accent_64.png",
+          "128": "art/png/accent/128/weapons/sh_rpg_weapons_bearded_axe_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/weapons/sh_rpg_weapons_bearded_axe_light_64.png",
+          "128": "art/png/light/128/weapons/sh_rpg_weapons_bearded_axe_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/weapons/sh_rpg_weapons_bearded_axe_dark_64.png",
+          "128": "art/png/dark/128/weapons/sh_rpg_weapons_bearded_axe_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "weapons-recurve-bow",
+      "label": "Recurve bow",
+      "category": "weapons",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/weapons/sh_rpg_weapons_recurve_bow.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/weapons/sh_rpg_weapons_recurve_bow_accent_64.png",
+          "128": "art/png/accent/128/weapons/sh_rpg_weapons_recurve_bow_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/weapons/sh_rpg_weapons_recurve_bow_light_64.png",
+          "128": "art/png/light/128/weapons/sh_rpg_weapons_recurve_bow_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/weapons/sh_rpg_weapons_recurve_bow_dark_64.png",
+          "128": "art/png/dark/128/weapons/sh_rpg_weapons_recurve_bow_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "weapons-crystal-staff",
+      "label": "Crystal staff",
+      "category": "weapons",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/weapons/sh_rpg_weapons_crystal_staff.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/weapons/sh_rpg_weapons_crystal_staff_accent_64.png",
+          "128": "art/png/accent/128/weapons/sh_rpg_weapons_crystal_staff_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/weapons/sh_rpg_weapons_crystal_staff_light_64.png",
+          "128": "art/png/light/128/weapons/sh_rpg_weapons_crystal_staff_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/weapons/sh_rpg_weapons_crystal_staff_dark_64.png",
+          "128": "art/png/dark/128/weapons/sh_rpg_weapons_crystal_staff_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "armor-great-helm",
+      "label": "Great helm",
+      "category": "armor",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/armor/sh_rpg_armor_great_helm.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/armor/sh_rpg_armor_great_helm_accent_64.png",
+          "128": "art/png/accent/128/armor/sh_rpg_armor_great_helm_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/armor/sh_rpg_armor_great_helm_light_64.png",
+          "128": "art/png/light/128/armor/sh_rpg_armor_great_helm_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/armor/sh_rpg_armor_great_helm_dark_64.png",
+          "128": "art/png/dark/128/armor/sh_rpg_armor_great_helm_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "armor-riding-boots",
+      "label": "Riding boots",
+      "category": "armor",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/armor/sh_rpg_armor_riding_boots.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/armor/sh_rpg_armor_riding_boots_accent_64.png",
+          "128": "art/png/accent/128/armor/sh_rpg_armor_riding_boots_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/armor/sh_rpg_armor_riding_boots_light_64.png",
+          "128": "art/png/light/128/armor/sh_rpg_armor_riding_boots_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/armor/sh_rpg_armor_riding_boots_dark_64.png",
+          "128": "art/png/dark/128/armor/sh_rpg_armor_riding_boots_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "armor-kite-shield",
+      "label": "Kite shield",
+      "category": "armor",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/armor/sh_rpg_armor_kite_shield.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/armor/sh_rpg_armor_kite_shield_accent_64.png",
+          "128": "art/png/accent/128/armor/sh_rpg_armor_kite_shield_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/armor/sh_rpg_armor_kite_shield_light_64.png",
+          "128": "art/png/light/128/armor/sh_rpg_armor_kite_shield_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/armor/sh_rpg_armor_kite_shield_dark_64.png",
+          "128": "art/png/dark/128/armor/sh_rpg_armor_kite_shield_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "armor-gem-ring",
+      "label": "Gem ring",
+      "category": "armor",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/armor/sh_rpg_armor_gem_ring.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/armor/sh_rpg_armor_gem_ring_accent_64.png",
+          "128": "art/png/accent/128/armor/sh_rpg_armor_gem_ring_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/armor/sh_rpg_armor_gem_ring_light_64.png",
+          "128": "art/png/light/128/armor/sh_rpg_armor_gem_ring_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/armor/sh_rpg_armor_gem_ring_dark_64.png",
+          "128": "art/png/dark/128/armor/sh_rpg_armor_gem_ring_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "supplies-healing-potion",
+      "label": "Healing potion",
+      "category": "supplies",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/supplies/sh_rpg_supplies_healing_potion.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/supplies/sh_rpg_supplies_healing_potion_accent_64.png",
+          "128": "art/png/accent/128/supplies/sh_rpg_supplies_healing_potion_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/supplies/sh_rpg_supplies_healing_potion_light_64.png",
+          "128": "art/png/light/128/supplies/sh_rpg_supplies_healing_potion_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/supplies/sh_rpg_supplies_healing_potion_dark_64.png",
+          "128": "art/png/dark/128/supplies/sh_rpg_supplies_healing_potion_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "supplies-wheat",
+      "label": "Wheat",
+      "category": "supplies",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/supplies/sh_rpg_supplies_wheat.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/supplies/sh_rpg_supplies_wheat_accent_64.png",
+          "128": "art/png/accent/128/supplies/sh_rpg_supplies_wheat_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/supplies/sh_rpg_supplies_wheat_light_64.png",
+          "128": "art/png/light/128/supplies/sh_rpg_supplies_wheat_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/supplies/sh_rpg_supplies_wheat_dark_64.png",
+          "128": "art/png/dark/128/supplies/sh_rpg_supplies_wheat_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "supplies-stew-bowl",
+      "label": "Stew bowl",
+      "category": "supplies",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/supplies/sh_rpg_supplies_stew_bowl.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/supplies/sh_rpg_supplies_stew_bowl_accent_64.png",
+          "128": "art/png/accent/128/supplies/sh_rpg_supplies_stew_bowl_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/supplies/sh_rpg_supplies_stew_bowl_light_64.png",
+          "128": "art/png/light/128/supplies/sh_rpg_supplies_stew_bowl_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/supplies/sh_rpg_supplies_stew_bowl_dark_64.png",
+          "128": "art/png/dark/128/supplies/sh_rpg_supplies_stew_bowl_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "supplies-copper-ore",
+      "label": "Copper ore",
+      "category": "supplies",
+      "source": "crafting-material-icons/copper-ore",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/supplies/sh_rpg_supplies_copper_ore.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/supplies/sh_rpg_supplies_copper_ore_accent_64.png",
+          "128": "art/png/accent/128/supplies/sh_rpg_supplies_copper_ore_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/supplies/sh_rpg_supplies_copper_ore_light_64.png",
+          "128": "art/png/light/128/supplies/sh_rpg_supplies_copper_ore_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/supplies/sh_rpg_supplies_copper_ore_dark_64.png",
+          "128": "art/png/dark/128/supplies/sh_rpg_supplies_copper_ore_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "magic-fire",
+      "label": "Fire",
+      "category": "magic",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/magic/sh_rpg_magic_fire.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/magic/sh_rpg_magic_fire_accent_64.png",
+          "128": "art/png/accent/128/magic/sh_rpg_magic_fire_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/magic/sh_rpg_magic_fire_light_64.png",
+          "128": "art/png/light/128/magic/sh_rpg_magic_fire_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/magic/sh_rpg_magic_fire_dark_64.png",
+          "128": "art/png/dark/128/magic/sh_rpg_magic_fire_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "magic-ice",
+      "label": "Ice",
+      "category": "magic",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/magic/sh_rpg_magic_ice.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/magic/sh_rpg_magic_ice_accent_64.png",
+          "128": "art/png/accent/128/magic/sh_rpg_magic_ice_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/magic/sh_rpg_magic_ice_light_64.png",
+          "128": "art/png/light/128/magic/sh_rpg_magic_ice_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/magic/sh_rpg_magic_ice_dark_64.png",
+          "128": "art/png/dark/128/magic/sh_rpg_magic_ice_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "magic-lightning",
+      "label": "Lightning",
+      "category": "magic",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/magic/sh_rpg_magic_lightning.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/magic/sh_rpg_magic_lightning_accent_64.png",
+          "128": "art/png/accent/128/magic/sh_rpg_magic_lightning_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/magic/sh_rpg_magic_lightning_light_64.png",
+          "128": "art/png/light/128/magic/sh_rpg_magic_lightning_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/magic/sh_rpg_magic_lightning_dark_64.png",
+          "128": "art/png/dark/128/magic/sh_rpg_magic_lightning_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "magic-mana-shield",
+      "label": "Mana shield",
+      "category": "magic",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/magic/sh_rpg_magic_mana_shield.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/magic/sh_rpg_magic_mana_shield_accent_64.png",
+          "128": "art/png/accent/128/magic/sh_rpg_magic_mana_shield_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/magic/sh_rpg_magic_mana_shield_light_64.png",
+          "128": "art/png/light/128/magic/sh_rpg_magic_mana_shield_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/magic/sh_rpg_magic_mana_shield_dark_64.png",
+          "128": "art/png/dark/128/magic/sh_rpg_magic_mana_shield_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "exploration-town-marker",
+      "label": "Town marker",
+      "category": "exploration",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/exploration/sh_rpg_exploration_town_marker.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/exploration/sh_rpg_exploration_town_marker_accent_64.png",
+          "128": "art/png/accent/128/exploration/sh_rpg_exploration_town_marker_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/exploration/sh_rpg_exploration_town_marker_light_64.png",
+          "128": "art/png/light/128/exploration/sh_rpg_exploration_town_marker_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/exploration/sh_rpg_exploration_town_marker_dark_64.png",
+          "128": "art/png/dark/128/exploration/sh_rpg_exploration_town_marker_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "exploration-port-marker",
+      "label": "Port marker",
+      "category": "exploration",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/exploration/sh_rpg_exploration_port_marker.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/exploration/sh_rpg_exploration_port_marker_accent_64.png",
+          "128": "art/png/accent/128/exploration/sh_rpg_exploration_port_marker_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/exploration/sh_rpg_exploration_port_marker_light_64.png",
+          "128": "art/png/light/128/exploration/sh_rpg_exploration_port_marker_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/exploration/sh_rpg_exploration_port_marker_dark_64.png",
+          "128": "art/png/dark/128/exploration/sh_rpg_exploration_port_marker_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "exploration-dungeon-marker",
+      "label": "Dungeon marker",
+      "category": "exploration",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/exploration/sh_rpg_exploration_dungeon_marker.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/exploration/sh_rpg_exploration_dungeon_marker_accent_64.png",
+          "128": "art/png/accent/128/exploration/sh_rpg_exploration_dungeon_marker_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/exploration/sh_rpg_exploration_dungeon_marker_light_64.png",
+          "128": "art/png/light/128/exploration/sh_rpg_exploration_dungeon_marker_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/exploration/sh_rpg_exploration_dungeon_marker_dark_64.png",
+          "128": "art/png/dark/128/exploration/sh_rpg_exploration_dungeon_marker_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "exploration-waystone-marker",
+      "label": "Waystone marker",
+      "category": "exploration",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/exploration/sh_rpg_exploration_waystone_marker.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/exploration/sh_rpg_exploration_waystone_marker_accent_64.png",
+          "128": "art/png/accent/128/exploration/sh_rpg_exploration_waystone_marker_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/exploration/sh_rpg_exploration_waystone_marker_light_64.png",
+          "128": "art/png/light/128/exploration/sh_rpg_exploration_waystone_marker_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/exploration/sh_rpg_exploration_waystone_marker_dark_64.png",
+          "128": "art/png/dark/128/exploration/sh_rpg_exploration_waystone_marker_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "interface-backpack",
+      "label": "Backpack",
+      "category": "interface",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/interface/sh_rpg_interface_backpack.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/interface/sh_rpg_interface_backpack_accent_64.png",
+          "128": "art/png/accent/128/interface/sh_rpg_interface_backpack_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/interface/sh_rpg_interface_backpack_light_64.png",
+          "128": "art/png/light/128/interface/sh_rpg_interface_backpack_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/interface/sh_rpg_interface_backpack_dark_64.png",
+          "128": "art/png/dark/128/interface/sh_rpg_interface_backpack_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "interface-settings-gear",
+      "label": "Settings gear",
+      "category": "interface",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/interface/sh_rpg_interface_settings_gear.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/interface/sh_rpg_interface_settings_gear_accent_64.png",
+          "128": "art/png/accent/128/interface/sh_rpg_interface_settings_gear_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/interface/sh_rpg_interface_settings_gear_light_64.png",
+          "128": "art/png/light/128/interface/sh_rpg_interface_settings_gear_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/interface/sh_rpg_interface_settings_gear_dark_64.png",
+          "128": "art/png/dark/128/interface/sh_rpg_interface_settings_gear_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "interface-manual-save",
+      "label": "Manual save",
+      "category": "interface",
+      "source": "save-load-ui-icons/manual-save",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/interface/sh_rpg_interface_manual_save.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/interface/sh_rpg_interface_manual_save_accent_64.png",
+          "128": "art/png/accent/128/interface/sh_rpg_interface_manual_save_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/interface/sh_rpg_interface_manual_save_light_64.png",
+          "128": "art/png/light/128/interface/sh_rpg_interface_manual_save_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/interface/sh_rpg_interface_manual_save_dark_64.png",
+          "128": "art/png/dark/128/interface/sh_rpg_interface_manual_save_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "interface-gamepad",
+      "label": "Gamepad",
+      "category": "interface",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/interface/sh_rpg_interface_gamepad.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/interface/sh_rpg_interface_gamepad_accent_64.png",
+          "128": "art/png/accent/128/interface/sh_rpg_interface_gamepad_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/interface/sh_rpg_interface_gamepad_light_64.png",
+          "128": "art/png/light/128/interface/sh_rpg_interface_gamepad_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/interface/sh_rpg_interface_gamepad_dark_64.png",
+          "128": "art/png/dark/128/interface/sh_rpg_interface_gamepad_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "creatures-mage",
+      "label": "Mage",
+      "category": "creatures",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/creatures/sh_rpg_creatures_mage.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/creatures/sh_rpg_creatures_mage_accent_64.png",
+          "128": "art/png/accent/128/creatures/sh_rpg_creatures_mage_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/creatures/sh_rpg_creatures_mage_light_64.png",
+          "128": "art/png/light/128/creatures/sh_rpg_creatures_mage_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/creatures/sh_rpg_creatures_mage_dark_64.png",
+          "128": "art/png/dark/128/creatures/sh_rpg_creatures_mage_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "creatures-skull",
+      "label": "Skull",
+      "category": "creatures",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/creatures/sh_rpg_creatures_skull.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/creatures/sh_rpg_creatures_skull_accent_64.png",
+          "128": "art/png/accent/128/creatures/sh_rpg_creatures_skull_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/creatures/sh_rpg_creatures_skull_light_64.png",
+          "128": "art/png/light/128/creatures/sh_rpg_creatures_skull_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/creatures/sh_rpg_creatures_skull_dark_64.png",
+          "128": "art/png/dark/128/creatures/sh_rpg_creatures_skull_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "creatures-slime",
+      "label": "Slime",
+      "category": "creatures",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/creatures/sh_rpg_creatures_slime.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/creatures/sh_rpg_creatures_slime_accent_64.png",
+          "128": "art/png/accent/128/creatures/sh_rpg_creatures_slime_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/creatures/sh_rpg_creatures_slime_light_64.png",
+          "128": "art/png/light/128/creatures/sh_rpg_creatures_slime_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/creatures/sh_rpg_creatures_slime_dark_64.png",
+          "128": "art/png/dark/128/creatures/sh_rpg_creatures_slime_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "creatures-dragon",
+      "label": "Dragon",
+      "category": "creatures",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/creatures/sh_rpg_creatures_dragon.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/creatures/sh_rpg_creatures_dragon_accent_64.png",
+          "128": "art/png/accent/128/creatures/sh_rpg_creatures_dragon_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/creatures/sh_rpg_creatures_dragon_light_64.png",
+          "128": "art/png/light/128/creatures/sh_rpg_creatures_dragon_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/creatures/sh_rpg_creatures_dragon_dark_64.png",
+          "128": "art/png/dark/128/creatures/sh_rpg_creatures_dragon_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "buildings-blacksmith-shop",
+      "label": "Blacksmith shop",
+      "category": "buildings",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/buildings/sh_rpg_buildings_blacksmith_shop.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/buildings/sh_rpg_buildings_blacksmith_shop_accent_64.png",
+          "128": "art/png/accent/128/buildings/sh_rpg_buildings_blacksmith_shop_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/buildings/sh_rpg_buildings_blacksmith_shop_light_64.png",
+          "128": "art/png/light/128/buildings/sh_rpg_buildings_blacksmith_shop_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/buildings/sh_rpg_buildings_blacksmith_shop_dark_64.png",
+          "128": "art/png/dark/128/buildings/sh_rpg_buildings_blacksmith_shop_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "buildings-windmill",
+      "label": "Windmill",
+      "category": "buildings",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/buildings/sh_rpg_buildings_windmill.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/buildings/sh_rpg_buildings_windmill_accent_64.png",
+          "128": "art/png/accent/128/buildings/sh_rpg_buildings_windmill_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/buildings/sh_rpg_buildings_windmill_light_64.png",
+          "128": "art/png/light/128/buildings/sh_rpg_buildings_windmill_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/buildings/sh_rpg_buildings_windmill_dark_64.png",
+          "128": "art/png/dark/128/buildings/sh_rpg_buildings_windmill_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "buildings-market-stall",
+      "label": "Market stall",
+      "category": "buildings",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/buildings/sh_rpg_buildings_market_stall.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/buildings/sh_rpg_buildings_market_stall_accent_64.png",
+          "128": "art/png/accent/128/buildings/sh_rpg_buildings_market_stall_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/buildings/sh_rpg_buildings_market_stall_light_64.png",
+          "128": "art/png/light/128/buildings/sh_rpg_buildings_market_stall_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/buildings/sh_rpg_buildings_market_stall_dark_64.png",
+          "128": "art/png/dark/128/buildings/sh_rpg_buildings_market_stall_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "buildings-greenhouse",
+      "label": "Greenhouse",
+      "category": "buildings",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/buildings/sh_rpg_buildings_greenhouse.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/buildings/sh_rpg_buildings_greenhouse_accent_64.png",
+          "128": "art/png/accent/128/buildings/sh_rpg_buildings_greenhouse_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/buildings/sh_rpg_buildings_greenhouse_light_64.png",
+          "128": "art/png/light/128/buildings/sh_rpg_buildings_greenhouse_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/buildings/sh_rpg_buildings_greenhouse_dark_64.png",
+          "128": "art/png/dark/128/buildings/sh_rpg_buildings_greenhouse_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "dungeon-iron-key",
+      "label": "Iron key",
+      "category": "dungeon",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/dungeon/sh_rpg_dungeon_iron_key.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/dungeon/sh_rpg_dungeon_iron_key_accent_64.png",
+          "128": "art/png/accent/128/dungeon/sh_rpg_dungeon_iron_key_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/dungeon/sh_rpg_dungeon_iron_key_light_64.png",
+          "128": "art/png/light/128/dungeon/sh_rpg_dungeon_iron_key_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/dungeon/sh_rpg_dungeon_iron_key_dark_64.png",
+          "128": "art/png/dark/128/dungeon/sh_rpg_dungeon_iron_key_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "dungeon-lever",
+      "label": "Lever",
+      "category": "dungeon",
+      "source": "dungeon-mechanism-icons/lever",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/dungeon/sh_rpg_dungeon_lever.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/dungeon/sh_rpg_dungeon_lever_accent_64.png",
+          "128": "art/png/accent/128/dungeon/sh_rpg_dungeon_lever_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/dungeon/sh_rpg_dungeon_lever_light_64.png",
+          "128": "art/png/light/128/dungeon/sh_rpg_dungeon_lever_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/dungeon/sh_rpg_dungeon_lever_dark_64.png",
+          "128": "art/png/dark/128/dungeon/sh_rpg_dungeon_lever_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "dungeon-wall-torch",
+      "label": "Wall torch",
+      "category": "dungeon",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/dungeon/sh_rpg_dungeon_wall_torch.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/dungeon/sh_rpg_dungeon_wall_torch_accent_64.png",
+          "128": "art/png/accent/128/dungeon/sh_rpg_dungeon_wall_torch_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/dungeon/sh_rpg_dungeon_wall_torch_light_64.png",
+          "128": "art/png/light/128/dungeon/sh_rpg_dungeon_wall_torch_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/dungeon/sh_rpg_dungeon_wall_torch_dark_64.png",
+          "128": "art/png/dark/128/dungeon/sh_rpg_dungeon_wall_torch_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "dungeon-compass",
+      "label": "Compass",
+      "category": "dungeon",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/dungeon/sh_rpg_dungeon_compass.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/dungeon/sh_rpg_dungeon_compass_accent_64.png",
+          "128": "art/png/accent/128/dungeon/sh_rpg_dungeon_compass_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/dungeon/sh_rpg_dungeon_compass_light_64.png",
+          "128": "art/png/light/128/dungeon/sh_rpg_dungeon_compass_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/dungeon/sh_rpg_dungeon_compass_dark_64.png",
+          "128": "art/png/dark/128/dungeon/sh_rpg_dungeon_compass_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "rewards-coin-stack",
+      "label": "Coin stack",
+      "category": "rewards",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/rewards/sh_rpg_rewards_coin_stack.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/rewards/sh_rpg_rewards_coin_stack_accent_64.png",
+          "128": "art/png/accent/128/rewards/sh_rpg_rewards_coin_stack_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/rewards/sh_rpg_rewards_coin_stack_light_64.png",
+          "128": "art/png/light/128/rewards/sh_rpg_rewards_coin_stack_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/rewards/sh_rpg_rewards_coin_stack_dark_64.png",
+          "128": "art/png/dark/128/rewards/sh_rpg_rewards_coin_stack_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "rewards-royal-crown",
+      "label": "Royal crown",
+      "category": "rewards",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/rewards/sh_rpg_rewards_royal_crown.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/rewards/sh_rpg_rewards_royal_crown_accent_64.png",
+          "128": "art/png/accent/128/rewards/sh_rpg_rewards_royal_crown_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/rewards/sh_rpg_rewards_royal_crown_light_64.png",
+          "128": "art/png/light/128/rewards/sh_rpg_rewards_royal_crown_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/rewards/sh_rpg_rewards_royal_crown_dark_64.png",
+          "128": "art/png/dark/128/rewards/sh_rpg_rewards_royal_crown_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "rewards-trophy",
+      "label": "Trophy",
+      "category": "rewards",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/rewards/sh_rpg_rewards_trophy.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/rewards/sh_rpg_rewards_trophy_accent_64.png",
+          "128": "art/png/accent/128/rewards/sh_rpg_rewards_trophy_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/rewards/sh_rpg_rewards_trophy_light_64.png",
+          "128": "art/png/light/128/rewards/sh_rpg_rewards_trophy_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/rewards/sh_rpg_rewards_trophy_dark_64.png",
+          "128": "art/png/dark/128/rewards/sh_rpg_rewards_trophy_dark_128.png"
+        }
+      }
+    },
+    {
+      "id": "rewards-quest-scroll",
+      "label": "Quest scroll",
+      "category": "rewards",
+      "source": "vector-rpg-icons",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "mode": "fixed",
+      "min_display_size": 32,
+      "svg": "art/svg/rewards/sh_rpg_rewards_quest_scroll.svg",
+      "png": {
+        "accent": {
+          "64": "art/png/accent/64/rewards/sh_rpg_rewards_quest_scroll_accent_64.png",
+          "128": "art/png/accent/128/rewards/sh_rpg_rewards_quest_scroll_accent_128.png"
+        },
+        "light": {
+          "64": "art/png/light/64/rewards/sh_rpg_rewards_quest_scroll_light_64.png",
+          "128": "art/png/light/128/rewards/sh_rpg_rewards_quest_scroll_light_128.png"
+        },
+        "dark": {
+          "64": "art/png/dark/64/rewards/sh_rpg_rewards_quest_scroll_dark_64.png",
+          "128": "art/png/dark/128/rewards/sh_rpg_rewards_quest_scroll_dark_128.png"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "image": "light-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "weapons-longsword": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/weapons/sh_rpg_weapons_longsword_light_128.png"
+    },
+    "weapons-bearded-axe": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/weapons/sh_rpg_weapons_bearded_axe_light_128.png"
+    },
+    "weapons-recurve-bow": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/weapons/sh_rpg_weapons_recurve_bow_light_128.png"
+    },
+    "weapons-crystal-staff": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/weapons/sh_rpg_weapons_crystal_staff_light_128.png"
+    }
+  }
+}

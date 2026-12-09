@@ -1,0 +1,55 @@
+{
+  "image": "accent-64.png",
+  "size": [
+    288,
+    72
+  ],
+  "origin": "top-left",
+  "cell_padding": 4,
+  "frames": {
+    "supplies-healing-potion": {
+      "x": 4,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/supplies/sh_rpg_supplies_healing_potion_accent_64.png"
+    },
+    "supplies-wheat": {
+      "x": 76,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/supplies/sh_rpg_supplies_wheat_accent_64.png"
+    },
+    "supplies-stew-bowl": {
+      "x": 148,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/supplies/sh_rpg_supplies_stew_bowl_accent_64.png"
+    },
+    "supplies-copper-ore": {
+      "x": 220,
+      "y": 4,
+      "width": 64,
+      "height": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/accent/64/supplies/sh_rpg_supplies_copper_ore_accent_64.png"
+    }
+  }
+}

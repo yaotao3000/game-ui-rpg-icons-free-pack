@@ -1,0 +1,55 @@
+{
+  "image": "light-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "buildings-blacksmith-shop": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/buildings/sh_rpg_buildings_blacksmith_shop_light_128.png"
+    },
+    "buildings-windmill": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/buildings/sh_rpg_buildings_windmill_light_128.png"
+    },
+    "buildings-market-stall": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/buildings/sh_rpg_buildings_market_stall_light_128.png"
+    },
+    "buildings-greenhouse": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/buildings/sh_rpg_buildings_greenhouse_light_128.png"
+    }
+  }
+}

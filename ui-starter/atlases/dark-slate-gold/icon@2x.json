@@ -1,0 +1,282 @@
+{
+  "texture": "icon@2x.png",
+  "size": [
+    540,
+    120
+  ],
+  "scale": 2,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 6,
+  "frames": {
+    "icon-settings": {
+      "rect": [
+        6,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-close": {
+      "rect": [
+        66,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-back": {
+      "rect": [
+        126,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-sound": {
+      "rect": [
+        186,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-mute": {
+      "rect": [
+        246,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-backpack": {
+      "rect": [
+        306,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-map": {
+      "rect": [
+        366,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-quest": {
+      "rect": [
+        426,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-coin": {
+      "rect": [
+        486,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-heart": {
+      "rect": [
+        6,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-shield": {
+      "rect": [
+        66,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-sword": {
+      "rect": [
+        126,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-pause": {
+      "rect": [
+        186,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-play": {
+      "rect": [
+        246,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "icon-save": {
+      "rect": [
+        306,
+        66,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

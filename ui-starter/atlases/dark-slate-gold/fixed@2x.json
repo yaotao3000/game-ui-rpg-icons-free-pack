@@ -1,0 +1,30 @@
+{
+  "texture": "fixed@2x.png",
+  "size": [
+    60,
+    60
+  ],
+  "scale": 2,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 6,
+  "frames": {
+    "slider-knob": {
+      "rect": [
+        6,
+        6,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "texture": "slot@1x.png",
+  "size": [
+    216,
+    54
+  ],
+  "scale": 1,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 3,
+  "frames": {
+    "slot-normal": {
+      "rect": [
+        3,
+        3,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    "slot-selected": {
+      "rect": [
+        57,
+        3,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    "slot-rare": {
+      "rect": [
+        111,
+        3,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    "slot-locked": {
+      "rect": [
+        165,
+        3,
+        48,
+        48
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        11,
+        11,
+        11,
+        11
+      ]
+    }
+  }
+}

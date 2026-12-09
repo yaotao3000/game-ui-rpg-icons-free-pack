@@ -1,0 +1,55 @@
+{
+  "image": "light-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "dungeon-iron-key": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/dungeon/sh_rpg_dungeon_iron_key_light_128.png"
+    },
+    "dungeon-lever": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/dungeon/sh_rpg_dungeon_lever_light_128.png"
+    },
+    "dungeon-wall-torch": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/dungeon/sh_rpg_dungeon_wall_torch_light_128.png"
+    },
+    "dungeon-compass": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/light/128/dungeon/sh_rpg_dungeon_compass_light_128.png"
+    }
+  }
+}

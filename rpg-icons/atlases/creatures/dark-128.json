@@ -1,0 +1,55 @@
+{
+  "image": "dark-128.png",
+  "size": [
+    576,
+    144
+  ],
+  "origin": "top-left",
+  "cell_padding": 8,
+  "frames": {
+    "creatures-mage": {
+      "x": 8,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/dark/128/creatures/sh_rpg_creatures_mage_dark_128.png"
+    },
+    "creatures-skull": {
+      "x": 152,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/dark/128/creatures/sh_rpg_creatures_skull_dark_128.png"
+    },
+    "creatures-slime": {
+      "x": 296,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/dark/128/creatures/sh_rpg_creatures_slime_dark_128.png"
+    },
+    "creatures-dragon": {
+      "x": 440,
+      "y": 8,
+      "width": 128,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "source": "art/png/dark/128/creatures/sh_rpg_creatures_dragon_dark_128.png"
+    }
+  }
+}

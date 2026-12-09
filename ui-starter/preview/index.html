@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-asset-prefix="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RPG UI Kit Preview · Small Hours</title>
+<link rel="stylesheet" href="preview.css">
+<script src="catalog.js" defer></script>
+<script src="preview.js" defer></script>
+<main>
+  <header>
+    <div>
+      <p class="kicker">Small Hours · Game UI Kit</p>
+      <h1>Wayfarer’s Camp</h1>
+    </div>
+    <label>Theme<select id="skin" aria-label="Theme"></select></label>
+  </header>
+  <p id="edition"></p>
+  <div class="scene">
+    <section class="panel">
+      <h2>Status</h2>
+      <p>Mira · Trail warden</p>
+      <div class="stat"><span>Health</span><output id="health-text">72 / 100</output></div>
+      <div id="meter" class="meter"><div id="fill"></div></div>
+      <div class="stat"><span>Mana</span><span>54 / 100</span></div>
+      <div class="meter" data-meter="mana"><div class="mana"></div></div>
+      <p class="hint">Try changing the selected item.</p>
+    </section>
+    <section class="panel">
+      <h2>Inventory</h2>
+      <div id="slots" class="slots" aria-label="Inventory slots"></div>
+      <div class="quest"><p class="kicker">Quest journal</p><strong>The old ferry</strong><p>Bring a tonic to the ferry keeper.</p></div>
+    </section>
+    <section class="panel">
+      <h2 id="item-name">Field tonic</h2>
+      <img id="item-image" width="48" height="48" alt="">
+      <p id="item-detail"></p>
+      <button type="button" id="use" class="kit-button">Use field tonic</button>
+      <button type="button" id="rest" class="kit-button secondary">Reset health</button>
+      <p id="notice" aria-live="polite">Choose an item.</p>
+    </section>
+  </div>
+  <section class="panel inspect">
+    <h2>Test a nine-slice part</h2>
+    <p>Stretch the same PNG and inspect its source borders. The dotted outline marks the display area.</p>
+    <div class="controls">
+      <label>Part<select id="part"></select></label>
+      <label>Width <output id="size-label">240 px</output><input id="size" type="range" min="36" max="420" value="240"></label>
+    </div>
+    <div class="stretch"><div id="piece" aria-label="Stretched nine-slice panel"></div></div>
+    <p id="info"></p>
+    <details><summary>Browse included art</summary><div id="gallery" class="gallery"></div></details>
+  </section>
+  <footer><a id="website-download" href="../README-UPGRADE.txt">Get the free starter</a><a href="https://yaotao3000.itch.io/crafting-recipe-ui-icons">Get all six themes on itch.io · $3.90</a></footer>
+</main>

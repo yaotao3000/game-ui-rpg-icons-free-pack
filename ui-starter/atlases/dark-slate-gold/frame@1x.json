@@ -1,0 +1,120 @@
+{
+  "texture": "frame@1x.png",
+  "size": [
+    468,
+    62
+  ],
+  "scale": 1,
+  "origin": "top-left",
+  "transparent_gutter_pixels": 3,
+  "frames": {
+    "main-panel": {
+      "rect": [
+        3,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    "popup-panel": {
+      "rect": [
+        81,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    "title-bar": {
+      "rect": [
+        159,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    "dialogue-box": {
+      "rect": [
+        237,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    "tooltip": {
+      "rect": [
+        315,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    "inventory-panel": {
+      "rect": [
+        393,
+        3,
+        72,
+        56
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "slice_ltrb": [
+        17,
+        17,
+        17,
+        17
+      ]
+    }
+  }
+}
