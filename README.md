@@ -26,6 +26,7 @@ A two-part MIT starter for game menus and 2D RPGs. It includes the Dark Slate Go
 
 | Edition | Adds | Price |
 | --- | --- | --- |
+| [Complete Pro Suite](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) | 5,600+ files across all four packs. [Free 4-in-1 RPG Starter Pack](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) includes one free ZIP. | $9.90 (save 40%) |
 | [Complete RPG Game UI Kit](https://yaotao3000.itch.io/crafting-recipe-ui-icons) | Six visual themes and 2,148 pre-cut PNGs | $3.90 |
 | [500 Vector RPG Icons](https://yaotao3000.itch.io/inventory-filter-icons) | 500 designs in ten categories, 3,000 PNG exports and editable SVGs | $4.90 |
 | [Dispatch UI](https://yaotao3000.itch.io/dispatch-ui) | 30 UI styles for game menus and HUDs | $4.90 |
